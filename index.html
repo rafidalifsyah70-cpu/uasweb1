@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Website Sistem Informasi</title> 
+</head>
+
+<!-- Bagian frameset utama membagi halaman menjadi 3 baris:
+     - Baris atas 20% tinggi halaman untuk header
+     - Baris tengah untuk konten utama (dibagi lagi menjadi menu dan isi)
+     - Baris bawah 5% untuk footer -->
+<frameset rows="20%,*,5%">
+
+    <!-- Frame pertama: menampilkan file header.html di bagian atas -->
+    <frame src="header.html" name="header">
+
+    <!-- Frame kedua: dibagi menjadi dua kolom:
+         - Kolom kiri 15% untuk menu navigasi
+         - Kolom kanan untuk konten utama -->
+    <frameset cols="15%,*">
+
+        <!-- Frame kiri: menampilkan file menu.html sebagai menu navigasi -->
+        <frame src="menu.html" name="menu">
+
+        <!-- Frame kanan: menampilkan file home.html sebagai konten utama -->
+        <frame src="home.html" name="konten">
+    </frameset>
+
+    <!-- Frame terakhir: menampilkan file footer.html di bagian bawah -->
+    <frame src="footer.html" name="footer">
+</frameset>
+</html>
